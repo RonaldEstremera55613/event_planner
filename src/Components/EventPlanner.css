@@ -113,23 +113,29 @@
   }
 .events_categories{
     display: flex;
+    flex-direction: row;
     gap: 30px;
     justify-content: center;
+    margin-top: 50px;
     
 }
 .events_categories ul{
     background-color: rgba(0,0,0,0.2);
     width: 270px;
-    /* padding: 0 10px; */
+    padding: 0 10px;
+    margin: 0;
+    list-style-type: none;
 }
   .events_categories ul h2{
-    background-color: #e46a9d;
+    background-color: #f85199;
     text-align: center;
-    padding: 5px 10px;
+    padding: 10px;
     color: white;
+    margin: 0 0 10px 0;
+    font-size: 1.2rem;
   }
   .events_categories ul li{
-    list-style-type: none;
-    font-size: 1.1rem;
-    line-height: 24px;
+    font-size: 1rem;
+    line-height: 28px;
+    color: #333;
   }
