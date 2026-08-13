@@ -111,7 +111,7 @@
     background-color: gray;
     text-align: center;
   }
-.events_categories{
+.event_categories{
     display: flex;
     flex-direction: row;
     gap: 30px;
@@ -119,14 +119,14 @@
     margin-top: 50px;
     
 }
-.events_categories ul{
+.event_categories ul{
     background-color: rgba(0,0,0,0.2);
     width: 270px;
     padding: 0 10px;
     margin: 0;
     list-style-type: none;
 }
-  .events_categories ul h2{
+  .event_categories ul h2{
     background-color: #f85199;
     text-align: center;
     padding: 10px;
@@ -134,7 +134,7 @@
     margin: 0 0 10px 0;
     font-size: 1.2rem;
   }
-  .events_categories ul li{
+  .event_categories ul li{
     font-size: 1rem;
     line-height: 28px;
     color: #333;
